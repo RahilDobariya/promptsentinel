@@ -21,6 +21,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 datasetPath = PROJECT_ROOT / "data" / "processed" / "dataset.csv"
 MODEL_DIR = PROJECT_ROOT / "models"
 modelSavePath = MODEL_DIR / "classifier.joblib"
+MODEL_PATH = modelSavePath   # alias kept for tests and external imports
 
 # hyperparams - C=1.0 worked best after trying a few values
 LR_C = 1.0
