@@ -1,6 +1,7 @@
 # PromptSentinel
 
 **Author:** Rahil Dobariya
+
 **Contact:** rahildobariya2024@gmail.com
 
 A real-time LLM safety classifier and output drift monitor built entirely from scratch.
